@@ -12,7 +12,8 @@ from enrichment import load_alerts, load_lookups, enrich_alert
 load_dotenv()
 
 MODEL = os.environ.get("LLM_MODEL", "")
-PROMPT_VERSION = "v2"
+#PROMPT_VERSION = "v2"
+PROMPT_VERSION = os.environ.get("PROMPT_VERSION", "v2")
 
 SYSTEM_PROMPT = """You are a Tier-1 SOC analyst assistant. You receive one authentication-related \
 security alert plus context about the user, the destination asset and the source IP. \
@@ -53,6 +54,12 @@ Respond with ONLY one JSON object, no markdown and no extra text, using exactly 
   "recommended_action": "one concrete next step for the analyst"
 }"""
 
+if PROMPT_VERSION != "v2":
+    # v1 is v2 without the Definitions paragraph
+    _start = SYSTEM_PROMPT.index("Definitions:")
+    _end = SYSTEM_PROMPT.index("How to reason:")
+    SYSTEM_PROMPT = SYSTEM_PROMPT[:_start] + SYSTEM_PROMPT[_end:]
+    
 VALID_VERDICTS = {"true_positive", "false_positive"}
 VALID_SEVERITIES = {"low", "medium", "high", "critical"}
 REQUIRED_KEYS = ["verdict", "confidence", "severity", "mitre_technique",

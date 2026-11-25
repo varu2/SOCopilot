@@ -1,8 +1,9 @@
 import json
 from pathlib import Path
+from config import SET_DIR as DATA_DIR
 
 # Finds the data folder relative to this file, so it works from any directory
-DATA_DIR = Path(__file__).resolve().parent.parent / "data"
+#DATA_DIR = Path(__file__).resolve().parent.parent / "data"
 
 
 def _load(filename):

@@ -3,9 +3,11 @@ import json
 import sqlite3
 import sys
 from pathlib import Path
+from config import SET_DIR as DATA_DIR, DB_PATH
 
-DATA_DIR = Path(__file__).resolve().parent.parent / "data"
-DB_PATH = DATA_DIR / "results.db"
+#DATA_DIR = Path(__file__).resolve().parent.parent / "data"
+#DB_PATH = DATA_DIR / "results.db"
+
 POSITIVE = "true_positive"  # "positive" means a real threat
 
 

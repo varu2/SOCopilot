@@ -1,0 +1,55 @@
+{
+  "erp-app-01": {
+    "type": "ERP application server",
+    "criticality": "high",
+    "internet_facing": false,
+    "allowed_departments": [
+      "Finance",
+      "Procurement",
+      "IT"
+    ]
+  },
+  "sso-portal": {
+    "type": "SSO portal",
+    "criticality": "high",
+    "internet_facing": true
+  },
+  "mail-gw-01": {
+    "type": "Mail gateway",
+    "criticality": "high",
+    "internet_facing": true
+  },
+  "bastion-02": {
+    "type": "Bastion host",
+    "criticality": "high",
+    "internet_facing": false
+  },
+  "git-srv-01": {
+    "type": "Source code server",
+    "criticality": "high",
+    "internet_facing": false,
+    "allowed_departments": [
+      "Engineering",
+      "IT"
+    ]
+  },
+  "hr-db-01": {
+    "type": "HR database server",
+    "criticality": "critical",
+    "internet_facing": false,
+    "allowed_departments": [
+      "HR",
+      "IT"
+    ]
+  },
+  "test-srv-05": {
+    "type": "QA test server",
+    "criticality": "low",
+    "internet_facing": false
+  },
+  "etl-srv-01": {
+    "type": "Data pipeline server",
+    "criticality": "medium",
+    "internet_facing": false
+  }
+}

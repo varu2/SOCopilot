@@ -1,0 +1,52 @@
+{
+  "203.0.113.9": {
+    "reputation": "malicious",
+    "category": "Known brute-force source",
+    "note": "Reported in multiple threat feeds"
+  },
+  "198.51.100.77": {
+    "reputation": "suspicious",
+    "category": "Residential proxy network",
+    "note": "Commonly abused to hide the origin of credential attacks"
+  },
+  "192.0.2.150": {
+    "reputation": "clean",
+    "category": "Residential ISP (India)",
+    "note": "No malicious history"
+  },
+  "192.0.2.151": {
+    "reputation": "clean",
+    "category": "Hotel / business ISP (United Arab Emirates)",
+    "note": "No malicious history"
+  },
+  "192.0.2.152": {
+    "reputation": "clean",
+    "category": "Residential ISP (India)",
+    "note": "No malicious history"
+  },
+  "10.10.60.12": {
+    "reputation": "internal",
+    "category": "Data pipeline host",
+    "note": "Runs the nightly ETL job that uses svc_etl"
+  },
+  "10.10.20.88": {
+    "reputation": "internal",
+    "category": "Developer workstation",
+    "note": "Assigned to dpatel"
+  },
+  "10.10.20.78": {
+    "reputation": "internal",
+    "category": "QA workstation",
+    "note": "Assigned to tjoseph"
+  },
+  "10.10.20.90": {
+    "reputation": "internal",
+    "category": "HR workstation",
+    "note": "Assigned to cmehta"
+  },
+  "10.10.20.15": {
+    "reputation": "internal",
+    "category": "IT admin workstation",
+    "note": "Assigned to rpillai"
+  }
+}

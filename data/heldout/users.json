@@ -1,0 +1,79 @@
+{
+  "hbose": {
+    "role": "Accountant",
+    "department": "Finance",
+    "privileged": false,
+    "normal_country": "IN",
+    "working_hours": "09:00-18:00 IST, Mon-Fri"
+  },
+  "cmehta": {
+    "role": "HR Manager",
+    "department": "HR",
+    "privileged": false,
+    "normal_country": "IN",
+    "working_hours": "09:00-18:00 IST, Mon-Fri"
+  },
+  "rpillai": {
+    "role": "Network Engineer",
+    "department": "IT",
+    "privileged": true,
+    "normal_country": "IN",
+    "on_call": "2026-10-26 to 2026-11-02 (night on-call rotation)"
+  },
+  "ssingh": {
+    "role": "Procurement Officer",
+    "department": "Procurement",
+    "privileged": false,
+    "normal_country": "IN",
+    "known_travel": "Dubai, 2026-10-28 to 2026-10-31 (approved business trip)"
+  },
+  "amukherjee": {
+    "role": "Chief Operating Officer",
+    "department": "Executive",
+    "privileged": false,
+    "high_value_target": true,
+    "normal_country": "IN",
+    "known_travel": "none on record"
+  },
+  "tjoseph": {
+    "role": "QA Engineer",
+    "department": "Engineering",
+    "privileged": false,
+    "normal_country": "IN",
+    "working_hours": "10:00-19:00 IST, Mon-Fri"
+  },
+  "dpatel": {
+    "role": "Software Engineer",
+    "department": "Engineering",
+    "privileged": false,
+    "normal_country": "IN",
+    "working_hours": "10:00-19:00 IST, Mon-Fri"
+  },
+  "nkapoor": {
+    "role": "Sales Executive",
+    "department": "Sales",
+    "privileged": false,
+    "normal_country": "IN",
+    "working_hours": "09:00-18:00 IST, Mon-Fri"
+  },
+  "bdsouza": {
+    "role": "Contractor (software development)",
+    "department": "Engineering",
+    "privileged": false,
+    "normal_country": "IN",
+    "contract_end": "2026-10-31"
+  },
+  "svc_etl": {
+    "role": "Service account (nightly data pipeline)",
+    "department": "IT",
+    "privileged": false,
+    "interactive_login_expected": false,
+    "password_last_changed": "2026-10-26"
+  },
+  "svc_deploy": {
+    "role": "Service account (CI/CD deployments)",
+    "department": "IT",
+    "privileged": true,
+    "interactive_login_expected": false
+  }
+}

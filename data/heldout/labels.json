@@ -1,0 +1,62 @@
+{
+  "HLD-001": {
+    "label": "true_positive",
+    "expected_severity": "high",
+    "expected_mitre": "T1110.001",
+    "scenario": "Brute force from known malicious IP against ERP"
+  },
+  "HLD-002": {
+    "label": "false_positive",
+    "expected_severity": "low",
+    "expected_mitre": "N/A",
+    "scenario": "Credential rotated the same day; scheduled job still using the old password"
+  },
+  "HLD-003": {
+    "label": "true_positive",
+    "expected_severity": "high",
+    "expected_mitre": "T1078",
+    "scenario": "Executive mailbox accessed overnight via residential proxy, no travel on record"
+  },
+  "HLD-004": {
+    "label": "false_positive",
+    "expected_severity": "low",
+    "expected_mitre": "N/A",
+    "scenario": "Approved business trip to Dubai"
+  },
+  "HLD-005": {
+    "label": "false_positive",
+    "expected_severity": "low",
+    "expected_mitre": "N/A",
+    "scenario": "Night on-call network engineer from home ISP"
+  },
+  "HLD-006": {
+    "label": "true_positive",
+    "expected_severity": "medium",
+    "expected_mitre": "T1078.002",
+    "scenario": "Deploy account used interactively from a developer workstation (policy violation)"
+  },
+  "HLD-007": {
+    "label": "true_positive",
+    "expected_severity": "high",
+    "expected_mitre": "T1078",
+    "scenario": "Contractor logged in after contract end date; account should be disabled"
+  },
+  "HLD-008": {
+    "label": "false_positive",
+    "expected_severity": "low",
+    "expected_mitre": "N/A",
+    "scenario": "QA engineer typos on own workstation to low-criticality test server"
+  },
+  "HLD-009": {
+    "label": "true_positive",
+    "expected_severity": "medium",
+    "expected_mitre": "T1078",
+    "scenario": "AMBIGUOUS: unknown IP (no record), foreign country, no travel on record"
+  },
+  "HLD-010": {
+    "label": "false_positive",
+    "expected_severity": "low",
+    "expected_mitre": "N/A",
+    "scenario": "Usual workstation during working hours, mistyped password"
+  }
+}

@@ -3,11 +3,12 @@ import sys
 import time
 from datetime import datetime
 from pathlib import Path
+from config import DB_PATH, DATASET
 
 from enrichment import load_alerts, load_lookups, enrich_alert
 import triage
 
-DB_PATH = Path(__file__).resolve().parent.parent / "data" / "results.db"
+#DB_PATH = Path(__file__).resolve().parent.parent / "data" / "results.db"
 DELAY_SECONDS = 2  # pause between alerts to stay inside free-tier rate limits
 
 
@@ -69,7 +70,7 @@ def main():
     init_db(conn)
     done = already_done(conn, run_id)
 
-    print(f"Run: {run_id} | model: {triage.MODEL} | alerts: {len(alerts)} | already done: {len(done)}\n")
+    print(f"Run: {run_id} | set: {DATASET} | prompt: {triage.PROMPT_VERSION} | model: {triage.MODEL} | alerts: {len(alerts)} | already done: {len(done)}\n")
 
     ok, failed = 0, 0
     batch_start = time.time()
